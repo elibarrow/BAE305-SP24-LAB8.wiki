@@ -1,5 +1,3 @@
-BAE305-SP24-LAB8 Wiki
-
 # Lab Report 8 - There's an App for That: App Development
 Eli Barrow & Isaac Stevens
 
